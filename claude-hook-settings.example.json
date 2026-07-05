@@ -1,0 +1,17 @@
+{
+  "//": "Merge this into the DEMO repo's .claude/settings.json (e.g. Cueberry's), not Groundhog's own. Fires groundhog on every Edit/Write tool call. No path scoping here — all filtering lives inside `groundhog hook`.",
+  "hooks": {
+    "PreToolUse": [
+      {
+        "matcher": "Edit|Write|MultiEdit",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "groundhog hook",
+            "timeout": 15
+          }
+        ]
+      }
+    ]
+  }
+}

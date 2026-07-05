@@ -1,0 +1,26 @@
+[project]
+name = "groundhog"
+version = "0.1.0"
+description = "A memory layer for coding agents: mines a repo's git history for past technical decisions and surfaces them to Claude Code via a PreToolUse hook."
+requires-python = ">=3.10"
+# Kept dependency-light on purpose. The git walker and extraction client are
+# stdlib-only (OpenRouter is called over urllib). python-dotenv is the one
+# convenience dep so the CLI auto-loads a local .env.
+dependencies = [
+    "python-dotenv>=1.0",
+]
+
+[project.optional-dependencies]
+# Filled in as the extraction + Cognee pieces are built.
+extract = []
+cognee = []
+
+[project.scripts]
+groundhog = "groundhog.cli:main"
+
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]

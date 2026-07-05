@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+*.egg-info/
+build/
+dist/
+.venv/
+venv/
+
+# The intermediate extraction file is environment-specific; regenerate it.
+extracted_memories.json
+
+# Local secrets
+.env
