@@ -172,3 +172,8 @@ Before the live demo: run the full ingest, review `extracted_memories.json`,
 `remember` it, wire the hook into Cueberry's `.claude/settings.json`, and do
 one real `Edit` on the demo file (candidate: the RabbitMQ consumer
 reconnection incident) to confirm the warning fires.
+
+## Disclaimer
+
+This project was built using [Claude Code](https://claude.com/claude-code),
+Anthropic's agentic coding tool.
